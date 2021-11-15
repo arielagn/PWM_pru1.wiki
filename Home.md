@@ -27,4 +27,16 @@ ECHO debe ser conectado a un pin que actúe como entrada digital, en este caso D
 
 ![pwm3](https://github.com/arielagn/PWM_pru1/blob/main/wiki_images/pwm3.png)
 
+# Node Red
+
+Para la parte de node red vamos a importar el flow siguiente:
+
+[Codigo Node-Red](https://github.com/arielagn/PWM_pru1/blob/main/flow_node_red.txt)
+
+Nos queda: 
+![node1](https://github.com/arielagn/PWM_pru1/blob/main/wiki_images/node1.png)
+
+Y la interface visual Web:
+
+![node2](https://github.com/arielagn/PWM_pru1/blob/main/wiki_images/node2.png)
 
